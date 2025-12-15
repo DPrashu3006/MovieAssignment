@@ -10,9 +10,9 @@ namespace MovieCollectionLibrary
         public string Language;
         public string pathForMovies;
         Dictionary<int,Movie> myDict;
-        public MovieCollection(string lang,Notify temp)
+        public MovieCollection(string language,Notify temp)
         {
-            Language = lang.ToLower();
+            Language = language.ToLower();
             myDelegate = temp;
 
             string directoryPath = @"D:\MovieCollections";
@@ -21,7 +21,7 @@ namespace MovieCollectionLibrary
                 Directory.CreateDirectory(directoryPath);
             }
 
-            string file = lang.ToLower() + ".json";
+            string file = language.ToLower() + ".json";
 
             string filePath = Path.Combine(directoryPath, file);
             pathForMovies = filePath;

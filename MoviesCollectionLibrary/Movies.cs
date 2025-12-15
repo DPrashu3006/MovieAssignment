@@ -3,7 +3,7 @@ namespace MovieCollectionLibrary
 {
     public class Movie
     {
-        public int Id { get; private set; }
+        public int Id { get; set; }
         public string Title { get; set; }
         public string LeadActor { get; set; }
         public string LeadActress { get; set; }

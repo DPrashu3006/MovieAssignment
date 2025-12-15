@@ -48,8 +48,8 @@ namespace MovieAssignment
 
                         if (!exist.ContainsKey(lang1.ToLower()))
                         {
-                            MovieCollection coll = new MovieCollection(lang1.ToLower(),notifyDelegate);
-                            exist[lang1.ToLower()] = coll;
+                            MovieCollection collection = new MovieCollection(lang1.ToLower(),notifyDelegate);
+                            exist[lang1.ToLower()] = collection;
                         }
 
                         obj.Add(exist[lang1.ToLower()]);
@@ -62,8 +62,8 @@ namespace MovieAssignment
 
                         if (!exist.ContainsKey(lang2.ToLower()))
                         {
-                            MovieCollection coll = new MovieCollection(lang2.ToLower(),notifyDelegate);
-                            exist[lang2.ToLower()] = coll;
+                            MovieCollection collection = new MovieCollection(lang2.ToLower(),notifyDelegate);
+                            exist[lang2.ToLower()] = collection;
                         }
 
                         obj.Remove(exist[lang2.ToLower()]);
@@ -77,8 +77,8 @@ namespace MovieAssignment
 
                         if (!exist.ContainsKey(lang3.ToLower()))
                         {
-                            MovieCollection coll = new MovieCollection(lang3.ToLower(), notifyDelegate);
-                            exist[lang3.ToLower()] = coll;
+                            MovieCollection collection = new MovieCollection(lang3.ToLower(), notifyDelegate);
+                            exist[lang3.ToLower()] = collection;
                         }
 
                         obj.Count(exist[lang3.ToLower()]);
@@ -92,8 +92,8 @@ namespace MovieAssignment
 
                         if (!exist.ContainsKey(lang4.ToLower()))
                         {
-                            MovieCollection coll = new MovieCollection(lang4.ToLower(), notifyDelegate);
-                            exist[lang4.ToLower()] = coll;
+                            MovieCollection collection = new MovieCollection(lang4.ToLower(), notifyDelegate);
+                            exist[lang4.ToLower()] = collection;
                         }
 
                         obj.Get(exist[lang4.ToLower()]);
