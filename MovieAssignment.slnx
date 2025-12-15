@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MovieAssignment/MovieAssignment.csproj" />
+  <Project Path="MoviesCollectionLibrary/MoviesCollectionLibrary.csproj" />
+</Solution>
