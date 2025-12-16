@@ -17,15 +17,20 @@ namespace MovieCollectionLibrary
 
             string directoryPath = @"D:\MovieCollections";
 
+            // If directory does not exists then create one.
             if (!Directory.Exists(directoryPath)) { 
                 Directory.CreateDirectory(directoryPath);
             }
 
+            // Create file name
             string file = language.ToLower() + ".json";
 
             string filePath = Path.Combine(directoryPath, file);
+
+            // Create complete path for the file.
             pathForMovies = filePath;
 
+            // If file does not exist then create one and initialize the empty json file.
             if (!File.Exists(filePath))
             {
                 File.Create(filePath).Close();
